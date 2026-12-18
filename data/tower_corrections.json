@@ -1,0 +1,20 @@
+{
+  "version": "corrections-v1",
+  "date": "2026-12-17",
+  "policy": "Hanya label yang jelas bertentangan dengan definisi tower TBM v5.0.1 yang dikoreksi. Label asli disimpan di field tbm_tower_original.",
+  "tower": {
+    "DOC-PDF-48591b9c": {"from": "Risk & Compliance", "to": "Network", "reason": "RG-CAP72-I adalah access point Wi-Fi 7 (LAN nirkabel), bukan alat tata kelola risiko."},
+    "DOC-PDF-ec4e27b7": {"from": "Application", "to": "Security", "reason": "PA-5400 Series adalah ML-Powered NGFW (Digital Security)."},
+    "DOC-WEB-949cbd9a": {"from": "Application", "to": "Data Center", "reason": "Galaxy VS ASI adalah UPS 3 fase (power, Data Center), sama dengan dokumen Galaxy VS lainnya."},
+    "DOC-WEB-70fe3c28": {"from": "Network", "to": "Data Center", "reason": "Static Transfer Switch adalah perangkat critical power, bukan switch jaringan."},
+    "DOC-PDF-2cc2d23c": {"from": "End User", "to": "Compute", "reason": "NVIDIA Accelerators for HPE adalah akselerator server (AI Compute)."},
+    "DOC-PDF-fdf613ab": {"from": "End User", "to": "Compute", "reason": "HPE Edgeline EL8000t adalah server edge (Servers)."},
+    "DOC-WEB-1cb36e5d": {"from": "End User", "to": "Network", "reason": "Catalyst Center Global Manager mengelola infrastruktur jaringan."},
+    "DOC-WEB-902022b6": {"from": "End User", "to": "Network", "reason": "Manajemen controller Catalyst Center melalui dashboard Meraki (jaringan)."},
+    "DOC-WEB-a3462164": {"from": "End User", "to": "Smart Devices", "reason": "Synology DVA1622 adalah NVR; disamakan dengan DVA7400 (Smart Devices)."},
+    "DOC-PDF-611458c8": {"from": "End User", "to": "Smart Devices", "reason": "Dahua DSS7016DR-S2 adalah sistem manajemen video/keamanan fisik, sama dengan NVR lain."}
+  },
+  "vendor": {
+    "DOC-PDF-d28ebb89": {"from": "Cisco Meraki", "to": "Cisco", "reason": "Dokumen adalah Memory Guide Cisco UCS, bukan produk Meraki."}
+  }
+}

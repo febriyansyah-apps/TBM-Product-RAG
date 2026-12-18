@@ -1,0 +1,134 @@
+{
+  "taxonomy": "TBM Council Technology Resource Towers",
+  "version": "5.0.1",
+  "source_url": "https://www.tbmcouncil.org/taxonomy/",
+  "definitions": "Concise paraphrases of official definitions; sub-tower names retained for interoperability",
+  "towers": [
+    {
+      "name": "Data Center",
+      "definition": "Facilities, power, cooling and physical hosting for technology equipment.",
+      "sub_towers": [
+        "Enterprise Data Center",
+        "Other Facilities"
+      ]
+    },
+    {
+      "name": "Compute",
+      "definition": "Processing infrastructure, servers, virtual machines and integrated compute systems.",
+      "sub_towers": [
+        "AI Compute",
+        "Servers",
+        "Converged Infrastructure",
+        "Mainframe",
+        "High Performance Computing (HPC)",
+        "Quantum"
+      ]
+    },
+    {
+      "name": "Storage",
+      "definition": "Shared persistent storage, archives and backup media across deployment environments.",
+      "sub_towers": [
+        "AI Storage",
+        "Online Storage",
+        "Offline Storage",
+        "Mainframe Online Storage",
+        "Mainframe Offline Storage"
+      ]
+    },
+    {
+      "name": "Network",
+      "definition": "Connectivity infrastructure carrying data and voice between technology environments.",
+      "sub_towers": [
+        "AI Network",
+        "LAN",
+        "Voice & Collaboration",
+        "WAN",
+        "Transport"
+      ]
+    },
+    {
+      "name": "Application",
+      "definition": "Software development, licensing, runtime platforms and application lifecycle operations.",
+      "sub_towers": [
+        "AI Models",
+        "Blockchain & Tokenization",
+        "Container Orchestration",
+        "Development",
+        "Licensing",
+        "Middleware",
+        "Mainframe Middleware",
+        "Support & Operations"
+      ]
+    },
+    {
+      "name": "Data",
+      "definition": "Databases, data operations, governance and enterprise information management.",
+      "sub_towers": [
+        "Data Operations",
+        "Data Management",
+        "Mainframe Database",
+        "Database"
+      ]
+    },
+    {
+      "name": "Delivery",
+      "definition": "Technology monitoring, service coordination and operational delivery management.",
+      "sub_towers": [
+        "Central Print",
+        "Client Management",
+        "Operations Center",
+        "Service Management",
+        "Tech Portfolio & Project Management"
+      ]
+    },
+    {
+      "name": "Tech Management",
+      "definition": "Technology leadership, finance, architecture, workforce and supplier administration.",
+      "sub_towers": [
+        "Enterprise Architecture",
+        "Tech Finance",
+        "Tech Human Capital Management",
+        "Tech Management & Strategy",
+        "Tech Vendor Management"
+      ]
+    },
+    {
+      "name": "Security",
+      "definition": "Digital protection and disaster recovery planning for technology operations.",
+      "sub_towers": [
+        "Digital Security",
+        "Disaster Recovery"
+      ]
+    },
+    {
+      "name": "Risk & Compliance",
+      "definition": "Technology risk, access governance, regulatory obligations and audit capabilities.",
+      "sub_towers": [
+        "Identity & Access Governance",
+        "Regulatory & Audit",
+        "Risk Management"
+      ]
+    },
+    {
+      "name": "Smart Devices",
+      "definition": "Embedded and connected devices sensing or controlling physical processes.",
+      "sub_towers": [
+        "Industrial & Control Systems",
+        "Intelligent Devices"
+      ]
+    },
+    {
+      "name": "End User",
+      "definition": "Workplace devices and direct support enabling individual technology use.",
+      "sub_towers": [
+        "Conferencing & AV",
+        "Deskside Support",
+        "Help Desk",
+        "Mobile Devices",
+        "Network Printers",
+        "Workspace"
+      ]
+    }
+  ],
+  "classification_policy": "One primary tower per document, selected by product function; cloud is a deployment attribute; document IDs are not SKU identifiers."
+}

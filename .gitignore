@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml
+*.log
+tests/
+eval/results/per_query.json
+eval/results/generation_per_query.json

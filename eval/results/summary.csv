@@ -1,0 +1,8 @@
+config,label,queries,hit_at_5,recall_at_5,mrr_at_5,ndcg_at_5,tower_hit_rate,router_acc,avg_latency_ms
+bm25,BM25 (Lexical),60,0.9667,0.8481,0.8644,0.8271,0.95,,56.1905
+dense,Dense (FAISS),60,0.9667,0.8331,0.8381,0.7866,0.9833,,51.3203
+hybrid,"Hybrid (BM25+FAISS, RRF)",60,1.0,0.8575,0.9311,0.8529,1.0,,166.5125
+tbm_guided,TBM-Guided Hybrid (usulan),60,1.0,0.8736,0.925,0.8608,1.0,0.88,174.7113
+tbm_semantic_only,Ablasi: router semantik saja,60,1.0,0.8653,0.9028,0.8455,1.0,0.68,134.0135
+tbm_boost_1.2,Ablasi: boost 1.2,60,1.0,0.8681,0.9347,0.8611,1.0,0.88,154.4978
+tbm_boost_2.0,Ablasi: boost 2.0,60,1.0,0.8806,0.9,0.8497,1.0,0.88,194.104

@@ -1,0 +1,787 @@
+[
+  {
+    "query_id": "A01",
+    "category": "a",
+    "query_text": "Perusahaan membutuhkan server rack untuk virtualisasi dan aplikasi intensif. Bagaimana Dell PowerEdge R760 memenuhi kebutuhan tersebut?",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-f281bdca6a629f2afbbe72aa80b4412accb4a5a7d0fdb72e49cca1643f4764ac"
+    ]
+  },
+  {
+    "query_id": "A02",
+    "category": "a",
+    "query_text": "Untuk pelatihan AI yang membutuhkan beberapa GPU, kemampuan apa yang ditawarkan Dell PowerEdge R760xa?",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-5daabb870c8f5acc0f4537d28b57152537346e2f36b64d0ac57b190ae3080ccd"
+    ]
+  },
+  {
+    "query_id": "A03",
+    "category": "a",
+    "query_text": "Kantor cabang membutuhkan firewall sekaligus SD-WAN dalam satu perangkat. Bagaimana FortiGate 60F memenuhi kebutuhan ini?",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-77a97c99e5e800837dc7eed4551c485d95e9822f60b4782bf97f90597a4eabc6"
+    ]
+  },
+  {
+    "query_id": "A04",
+    "category": "a",
+    "query_text": "Kampus ingin memanfaatkan pita 6 GHz untuk aplikasi video berlatensi rendah. Bagaimana Aruba 630 Series menjawab kebutuhan ini?",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-21ea7a49c2200ade1e5a86f00f9222132a740e08b35228d9300530ec404f1900"
+    ]
+  },
+  {
+    "query_id": "A05",
+    "category": "a",
+    "query_text": "Untuk menjaga ketersediaan daya infrastruktur kritis, solusi apa yang ditawarkan APC Galaxy VS?",
+    "expected_tbm_tower": [
+      "Data Center"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-dc231834c41d9cc6f4f1fc7f894912c091f22a414031e544584a8be05fd9daf1"
+    ]
+  },
+  {
+    "query_id": "A06",
+    "category": "a",
+    "query_text": "Organisasi ingin desktop virtual dengan dukungan GPU NVIDIA. Apa fungsi Sangfor aDesk untuk kebutuhan tersebut?",
+    "expected_tbm_tower": [
+      "End User"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-e7b64632e99293038c6f1f2aa3153c10327cf7f82255a227764f4d1d9a5cdd6a"
+    ]
+  },
+  {
+    "query_id": "A07",
+    "category": "a",
+    "query_text": "Bagaimana NetApp AFF A-Series mendukung modernisasi storage all-flash dan pengelolaan data hybrid cloud?",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-447c90affc079221f5185b28086b6c2601964194ef701c36f6a7ff800c7c58d7"
+    ]
+  },
+  {
+    "query_id": "A08",
+    "category": "a",
+    "query_text": "Tim keuangan TI memerlukan atribusi biaya cloud ke tim dan proyek. Bagaimana ManageEngine CloudSpend mendukung showback atau chargeback?",
+    "expected_tbm_tower": [
+      "Tech Management"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-65f3a5b692a6bc7a317d62c5db16d65cdc497b42198fc48e6a1fd1f0faadf73f"
+    ]
+  },
+  {
+    "query_id": "A09",
+    "category": "a",
+    "query_text": "Bagaimana ServiceDesk Plus Cloud mengurangi pekerjaan pemeliharaan help desk dan pembaruan sistem oleh tim internal?",
+    "expected_tbm_tower": [
+      "Delivery"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-e950a4b43a24ec0e57f9c49e9add174bb6182a9bbda5a26c1f43aaebc6d66d40"
+    ]
+  },
+  {
+    "query_id": "A10",
+    "category": "a",
+    "query_text": "Perusahaan ingin memulihkan workload VMware dan Hyper-V serta memvalidasi restore point. Kemampuan apa yang disediakan Veeam Backup & Replication?",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-2a4ddb007179b8931a0041817f93bae496d1942c672b0734c3056b86fe0b536d"
+    ]
+  },
+  {
+    "query_id": "B01",
+    "category": "b",
+    "query_text": "Batasi pencarian pada tower Data Center dan Compute: tampilkan solusi APC Galaxy VS untuk daya dan Dell PowerEdge R760 untuk komputasi.",
+    "expected_tbm_tower": [
+      "Data Center",
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-dc231834c41d9cc6f4f1fc7f894912c091f22a414031e544584a8be05fd9daf1",
+      "DOC-PDF-f281bdca6a629f2afbbe72aa80b4412accb4a5a7d0fdb72e49cca1643f4764ac"
+    ]
+  },
+  {
+    "query_id": "B02",
+    "category": "b",
+    "query_text": "Pada tower Storage, cari dokumentasi NetApp AFF A-Series untuk penyimpanan all-flash.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-447c90affc079221f5185b28086b6c2601964194ef701c36f6a7ff800c7c58d7"
+    ]
+  },
+  {
+    "query_id": "B03",
+    "category": "b",
+    "query_text": "Pada tower Network, cari access point Aruba 630 Series yang mendukung pita 6 GHz.",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-21ea7a49c2200ade1e5a86f00f9222132a740e08b35228d9300530ec404f1900"
+    ]
+  },
+  {
+    "query_id": "B04",
+    "category": "b",
+    "query_text": "Pada tower Application, cari Bosch BVMS 11.1.1 dan Intelligent Video Analytics 6.30 untuk pengelolaan serta analisis video.",
+    "expected_tbm_tower": [
+      "Application",
+      "Smart Devices"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-2bf9cb655d45371941a3a54afcf41f3355e3dcef6ceaa37593dbc2aa91d94d1d",
+      "DOC-PDF-5b24deab7b536fd9067fa94ed8c8c8247fd4644d67de871b1e789d45bd6fa4ff"
+    ]
+  },
+  {
+    "query_id": "B05",
+    "category": "b",
+    "query_text": "Pada tower Data, cari kemampuan Microsoft SQL Server 2019 berdasarkan dokumen edisinya.",
+    "expected_tbm_tower": [
+      "Data"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-a5d423de4c3954dd6960e2d52dec8b4c71080888dea49b259805a100b999f135"
+    ]
+  },
+  {
+    "query_id": "B06",
+    "category": "b",
+    "query_text": "Pada tower Delivery, cari ServiceDesk Plus Cloud untuk manajemen layanan TI.",
+    "expected_tbm_tower": [
+      "Delivery"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-e950a4b43a24ec0e57f9c49e9add174bb6182a9bbda5a26c1f43aaebc6d66d40"
+    ]
+  },
+  {
+    "query_id": "B07",
+    "category": "b",
+    "query_text": "Pada tower Tech Management, cari ManageEngine CloudSpend untuk pengelolaan biaya cloud.",
+    "expected_tbm_tower": [
+      "Tech Management"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-65f3a5b692a6bc7a317d62c5db16d65cdc497b42198fc48e6a1fd1f0faadf73f"
+    ]
+  },
+  {
+    "query_id": "B08",
+    "category": "b",
+    "query_text": "Pada tower Security, cari FortiGate 100F untuk firewall dan SD-WAN.",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-51371aa8717cfe307df422e81ef8662ba79a377e7a096b72ec102558b0ac308f"
+    ]
+  },
+  {
+    "query_id": "B09",
+    "category": "b",
+    "query_text": "Pada tower Risk & Compliance, cari ManageEngine ADAudit Plus untuk audit dan kepatuhan identitas.",
+    "expected_tbm_tower": [
+      "Risk & Compliance"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-d77098667190e601dbe9bcd6ce1ed49282fdbf7a603603db5e6578e13723b078"
+    ]
+  },
+  {
+    "query_id": "B10",
+    "category": "b",
+    "query_text": "Pada tower End User, cari Sangfor aDesk untuk virtual desktop infrastructure.",
+    "expected_tbm_tower": [
+      "End User"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-e7b64632e99293038c6f1f2aa3153c10327cf7f82255a227764f4d1d9a5cdd6a"
+    ]
+  },
+  {
+    "query_id": "D01",
+    "category": "d",
+    "query_text": "Berapa form factor dan jumlah socket Dell PowerEdge R760, serta generasi prosesor Intel Xeon yang disebut dalam datasheet?",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-f281bdca6a629f2afbbe72aa80b4412accb4a5a7d0fdb72e49cca1643f4764ac"
+    ],
+    "gold_facts": [
+      "\\b2U\\b",
+      "two-?socket|2-?socket|dua.?so[ck]ket|2 so[ck]ket",
+      "4th Gen|generasi (ke-?4|keempat)|Gen(erasi)? ?4",
+      "5th Gen|generasi (ke-?5|kelima)|Gen(erasi)? ?5"
+    ]
+  },
+  {
+    "query_id": "D02",
+    "category": "d",
+    "query_text": "Berapa jumlah maksimum GPU double-width dan single-width yang disebut untuk Dell PowerEdge R760xa?",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-5daabb870c8f5acc0f4537d28b57152537346e2f36b64d0ac57b190ae3080ccd"
+    ],
+    "gold_facts": [
+      "\\b(4|four|empat)\\b",
+      "\\b12\\b"
+    ]
+  },
+  {
+    "query_id": "D03",
+    "category": "d",
+    "query_text": "Pada Lenovo ThinkSystem SR650 V4, berapa maksimum slot RDIMM, drive NVMe, dan slot PCIe Gen5 yang disebut dalam datasheet?",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-ae80386226e595ab8592756a7dc73b8c65d08f2ae7bdff45bc6e70b7520e1ba0"
+    ],
+    "gold_facts": [
+      "\\b32(x|\\b)",
+      "\\b36(x|\\b)",
+      "\\b10(x|\\b)"
+    ]
+  },
+  {
+    "query_id": "D04",
+    "category": "d",
+    "query_text": "Menurut datasheet FortiGate 100F yang diindeks, berapa throughput firewall, IPS, NGFW, dan threat protection? Bedakan setiap metrik.",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-51371aa8717cfe307df422e81ef8662ba79a377e7a096b72ec102558b0ac308f"
+    ],
+    "gold_facts": [
+      "\\b20\\s?Gbps|20 ?/ ?18 ?/ ?10",
+      "2[.,]6\\s?Gbps",
+      "1[.,]6\\s?Gbps",
+      "(?<![.,\\d])1\\s?Gbps"
+    ]
+  },
+  {
+    "query_id": "D05",
+    "category": "d",
+    "query_text": "Menurut datasheet FortiGate 200F yang menyebut firewall 27 Gbps, berapa throughput IPS, NGFW, dan threat protection?",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-cbf16081a8ef0d2ad1d36fdab79b22a6074b9befd928e999bf0a7f545bbd348a"
+    ],
+    "gold_facts": [
+      "(?<![.,\\d])5\\s?Gbps",
+      "3[.,]5\\s?Gbps",
+      "(?<![.,\\d])3\\s?Gbps"
+    ]
+  },
+  {
+    "query_id": "D06",
+    "category": "d",
+    "query_text": "Standar Wi-Fi, konfigurasi spatial stream, dan aggregate frame rate maksimum apa yang tercantum untuk Cisco Meraki MR36?",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-86df0cc2c2080c9ef76172b20fb398525e5585e720801ed03310926d8c8d405b"
+    ],
+    "gold_facts": [
+      "802\\.11ax|Wi-?Fi ?6",
+      "2x2(:2)?",
+      "1[.,]5\\s?Gbps"
+    ]
+  },
+  {
+    "query_id": "D07",
+    "category": "d",
+    "query_text": "Pita frekuensi tambahan dan jumlah radio apa yang disebut untuk Aruba 630 Series pada dukungan Wi-Fi 6E?",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-21ea7a49c2200ade1e5a86f00f9222132a740e08b35228d9300530ec404f1900"
+    ],
+    "gold_facts": [
+      "6\\s?GHz",
+      "\\b(3|three|tiga)\\b[^.]{0,20}radio|radio[^.]{0,20}\\b(3|three|tiga)\\b|tri-?band"
+    ]
+  },
+  {
+    "query_id": "D08",
+    "category": "d",
+    "query_text": "Berapa rentang daya APC Galaxy VS pada tegangan 480 V dan 208 V menurut dokumen korpus?",
+    "expected_tbm_tower": [
+      "Data Center"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-dc231834c41d9cc6f4f1fc7f894912c091f22a414031e544584a8be05fd9daf1"
+    ],
+    "gold_facts": [
+      "20\\s?[–-]\\s?150\\s?kW",
+      "10\\s?[–-]\\s?75\\s?kW"
+    ]
+  },
+  {
+    "query_id": "D09",
+    "category": "d",
+    "query_text": "Pada datasheet FlashArray//X, protokol NVMe-oF dan protokol file apa yang disebut? Sertakan kapasitas efektif maksimum dan kualifikasi angkanya.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-9dd3f8c81bef095f9fb6fb47c5955cec1eea7a7faebc011140423e4fb6f88f33"
+    ],
+    "gold_facts": [
+      "Fibre Channel|\\bFC\\b",
+      "RoCE",
+      "\\bTCP\\b",
+      "\\bSMB\\b",
+      "\\bNFS\\b",
+      "4[.,]4\\s?PB"
+    ]
+  },
+  {
+    "query_id": "D10",
+    "category": "d",
+    "query_text": "Bahasa scripting apa yang didukung editor command script Bosch BVMS 11.1.1?",
+    "expected_tbm_tower": [
+      "Smart Devices"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-5b24deab7b536fd9067fa94ed8c8c8247fd4644d67de871b1e789d45bd6fa4ff"
+    ],
+    "gold_facts": [
+      "C#",
+      "VB\\.?NET"
+    ]
+  },
+  {
+    "query_id": "E01",
+    "category": "e",
+    "query_text": "Bandingkan Dell PowerEdge R760 dan R760xa dari fokus workload serta dukungan akselerasi GPU yang dinyatakan dalam dokumen.",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-f281bdca6a629f2afbbe72aa80b4412accb4a5a7d0fdb72e49cca1643f4764ac",
+      "DOC-PDF-5daabb870c8f5acc0f4537d28b57152537346e2f36b64d0ac57b190ae3080ccd"
+    ]
+  },
+  {
+    "query_id": "E02",
+    "category": "e",
+    "query_text": "Bandingkan Dell PowerEdge R760 dan Lenovo ThinkSystem SR650 V4 dari form factor, prosesor, serta opsi memori yang terdokumentasi.",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-f281bdca6a629f2afbbe72aa80b4412accb4a5a7d0fdb72e49cca1643f4764ac",
+      "DOC-PDF-ae80386226e595ab8592756a7dc73b8c65d08f2ae7bdff45bc6e70b7520e1ba0"
+    ]
+  },
+  {
+    "query_id": "E03",
+    "category": "e",
+    "query_text": "Bandingkan FortiGate 100F dan 200F berdasarkan throughput firewall, IPS, NGFW, dan threat protection pada kedua datasheet yang ditentukan; jangan mencampurkan metrik.",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-51371aa8717cfe307df422e81ef8662ba79a377e7a096b72ec102558b0ac308f",
+      "DOC-PDF-cbf16081a8ef0d2ad1d36fdab79b22a6074b9befd928e999bf0a7f545bbd348a"
+    ]
+  },
+  {
+    "query_id": "E04",
+    "category": "e",
+    "query_text": "Bandingkan FortiGate 60F dan 100F untuk kebutuhan firewall dan SD-WAN cabang, berdasarkan fitur dan throughput IPS pada dokumen.",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-77a97c99e5e800837dc7eed4551c485d95e9822f60b4782bf97f90597a4eabc6",
+      "DOC-PDF-51371aa8717cfe307df422e81ef8662ba79a377e7a096b72ec102558b0ac308f"
+    ]
+  },
+  {
+    "query_id": "E05",
+    "category": "e",
+    "query_text": "Bandingkan Aruba 630 Series dan Cisco Meraki MR36 berdasarkan generasi Wi-Fi serta pita frekuensi yang didokumentasikan.",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-21ea7a49c2200ade1e5a86f00f9222132a740e08b35228d9300530ec404f1900",
+      "DOC-PDF-86df0cc2c2080c9ef76172b20fb398525e5585e720801ed03310926d8c8d405b"
+    ]
+  },
+  {
+    "query_id": "E06",
+    "category": "e",
+    "query_text": "Bandingkan NetApp AFF A-Series dan Pure Storage FlashArray//X dari fokus workload serta kemampuan pengelolaan dan perlindungan data yang dijelaskan.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-447c90affc079221f5185b28086b6c2601964194ef701c36f6a7ff800c7c58d7",
+      "DOC-PDF-9dd3f8c81bef095f9fb6fb47c5955cec1eea7a7faebc011140423e4fb6f88f33"
+    ]
+  },
+  {
+    "query_id": "E07",
+    "category": "e",
+    "query_text": "Bandingkan FlashArray//RC20 dan FlashArray//X dari sasaran deployment serta fokus kapasitas atau kinerja; hindari mengasumsikan harga yang tidak disebutkan.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-bf2906bf1161be2b4b02390e23e913ba51abaf8f6535a1731cd7cd16c7e160d0",
+      "DOC-PDF-9dd3f8c81bef095f9fb6fb47c5955cec1eea7a7faebc011140423e4fb6f88f33"
+    ]
+  },
+  {
+    "query_id": "E08",
+    "category": "e",
+    "query_text": "Bandingkan ManageEngine CloudSpend dan Google Cloud Cost Management dari atribusi biaya serta kontrol anggaran yang terdokumentasi.",
+    "expected_tbm_tower": [
+      "Tech Management"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-65f3a5b692a6bc7a317d62c5db16d65cdc497b42198fc48e6a1fd1f0faadf73f",
+      "DOC-WEB-f84e6fa7518f89f61345422c91931509fabea7eebe21e53a38c09137df3c7976"
+    ]
+  },
+  {
+    "query_id": "E09",
+    "category": "e",
+    "query_text": "Bandingkan fungsi Bosch Intelligent Video Analytics 6.30 dan BVMS 11.1.1 untuk analisis objek serta pengelolaan sistem video.",
+    "expected_tbm_tower": [
+      "Application",
+      "Smart Devices"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-2bf9cb655d45371941a3a54afcf41f3355e3dcef6ceaa37593dbc2aa91d94d1d",
+      "DOC-PDF-5b24deab7b536fd9067fa94ed8c8c8247fd4644d67de871b1e789d45bd6fa4ff"
+    ]
+  },
+  {
+    "query_id": "E10",
+    "category": "e",
+    "query_text": "Bandingkan peran ServiceDesk Plus Cloud dan CloudSpend dalam operasi TI dan pengelolaan biaya; jelaskan mengapa keduanya menjawab kebutuhan berbeda.",
+    "expected_tbm_tower": [
+      "Delivery",
+      "Tech Management"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-e950a4b43a24ec0e57f9c49e9add174bb6182a9bbda5a26c1f43aaebc6d66d40",
+      "DOC-WEB-65f3a5b692a6bc7a317d62c5db16d65cdc497b42198fc48e6a1fd1f0faadf73f"
+    ]
+  },
+  {
+    "query_id": "F01",
+    "category": "f",
+    "query_text": "Toko kecil butuh perekam video jaringan dengan port PoE bawaan untuk 4 sampai 8 kamera IP.",
+    "expected_tbm_tower": [
+      "Smart Devices"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-23dcdb9a74f496dc00d95d4820b49deefc2e6e4450c9c109fd1dd1f52bcd9893",
+      "DOC-WEB-0034ebbce2c4b2bcbad0a5fc43b11c850d5db29860b2fb1b82e85b6248da051c",
+      "DOC-WEB-88b0f071c9bc7bff1e5012115f23aac91eff1f49183f4975a240c0ee15803e9a",
+      "DOC-WEB-775be3baa23317b61bf614260210a8eeaf9e90c72b54094f896a4692b90ef5dc",
+      "DOC-WEB-1bafa73d2aa14fb350e02221ef390af2f9d4d579a129d41fdfd5c2e3dd33ba00",
+      "DOC-WEB-a449494e55929dc780785e1bbf249fec6ba248a12cada6985fac0108d032d094",
+      "DOC-WEB-e6cbb004da6e1ab44ef9544004218f0c52a2592115070b65b5e54dc3624539f0",
+      "DOC-PDF-2ee27550ffc459da70edbec4107911a35cc9ad795e3bd4ea3685b49ae50ead9b",
+      "DOC-PDF-458db458cff57beb91e0f21a58ce3e0c8f785bade9c501b549be644a6f048ead",
+      "DOC-PDF-293f31c5f8cac25b0620c2a2158680327c77a13a5d87e6878d17a8ddf5600ee5"
+    ]
+  },
+  {
+    "query_id": "F02",
+    "category": "f",
+    "query_text": "Firewall generasi baru untuk kantor cabang yang sekaligus menyediakan SD-WAN.",
+    "expected_tbm_tower": [
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-77a97c99e5e800837dc7eed4551c485d95e9822f60b4782bf97f90597a4eabc6",
+      "DOC-PDF-51371aa8717cfe307df422e81ef8662ba79a377e7a096b72ec102558b0ac308f",
+      "DOC-PDF-cbf16081a8ef0d2ad1d36fdab79b22a6074b9befd928e999bf0a7f545bbd348a",
+      "DOC-PDF-72c045300e1bf7549e1c7b30f81e658e76f6d52ac554120131062b2a68d62337"
+    ]
+  },
+  {
+    "query_id": "F03",
+    "category": "f",
+    "query_text": "Access point Wi-Fi 6 atau lebih baru untuk jaringan nirkabel kampus.",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-21ea7a49c2200ade1e5a86f00f9222132a740e08b35228d9300530ec404f1900",
+      "DOC-PDF-86df0cc2c2080c9ef76172b20fb398525e5585e720801ed03310926d8c8d405b",
+      "DOC-PDF-0ef1b81d0e68cc798aa593f038a5fc4f1c6047105e9f2475ef672b3a2c21a537",
+      "DOC-PDF-d50798dcc42ebe910f1aad4258e375a584acfc452cc3919be932f2a61e6947a3",
+      "DOC-PDF-48591b9cb2bbb7955ae0020731c9c3e4e2c971eb1662b77b2c3201f87302a2c8"
+    ]
+  },
+  {
+    "query_id": "F04",
+    "category": "f",
+    "query_text": "Solusi backup dan pemulihan cepat untuk mesin virtual dan beban kerja hybrid cloud.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-2a4ddb007179b8931a0041817f93bae496d1942c672b0734c3056b86fe0b536d",
+      "DOC-WEB-e5b2972901e0c4401e9912b66bacf90c65998c20f79aa222ebf4c26d71628d67",
+      "DOC-PDF-3232d8ace101d71113968d5d96a6d51fa6ea4e0dc9ebe37c93d5833c7b8714b7"
+    ]
+  },
+  {
+    "query_id": "F05",
+    "category": "f",
+    "query_text": "NAS rackmount untuk berbagi file dan backup di kantor UKM.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-7f96f3db8fdbb2589814c45f486a16d191aff9ae85e751c6f910582c71d8075b",
+      "DOC-WEB-2801f108cc3f2c7d7a67b93d98c01c1a4f0ced4f4b8273279bb250575bf7e860"
+    ]
+  },
+  {
+    "query_id": "F06",
+    "category": "f",
+    "query_text": "Infrastruktur hiperkonvergen yang menyatukan compute dan storage untuk virtualisasi.",
+    "expected_tbm_tower": [
+      "Compute",
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-9da49d2647a28767246b7d4266e5ff970221198968f8fae2ecc80b39873c0bc5",
+      "DOC-PDF-fc8cc89adbb01b0b39f8dc0ad302038b9a86db9d2132c0069bce9efb7bb0c372",
+      "DOC-PDF-01c912217dd7892dfb3e6b8fef783fdbdda87d3ab7b7e1d221beab9b52d6bf53",
+      "DOC-WEB-889bcb9b1830ed93f61f72291fd13fb195eec63f0a77e17219ee7760e9e5ed13",
+      "DOC-PDF-620cd5c05c3a86738bcffecfea4f5eb371ab69004c148654dab7c3b10ee67bd1",
+      "DOC-PDF-c05aa53bf64d89025a595a8916892804a9bc71eec783ec32c9572d18f80e09fe"
+    ]
+  },
+  {
+    "query_id": "F07",
+    "category": "f",
+    "query_text": "Alat untuk memantau dan mengalokasikan biaya penggunaan cloud ke setiap tim dan proyek.",
+    "expected_tbm_tower": [
+      "Tech Management"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-65f3a5b692a6bc7a317d62c5db16d65cdc497b42198fc48e6a1fd1f0faadf73f",
+      "DOC-WEB-f84e6fa7518f89f61345422c91931509fabea7eebe21e53a38c09137df3c7976",
+      "DOC-WEB-b05ce82181884fca6c3b67f04e260bc711bb6aab2a925ae2ff54b83f541fe10a",
+      "DOC-WEB-18de4c61a67d8f9bc2dd24bcfb7ad41dff811024d73d9cdf9f4e1f6a1cc2d99f"
+    ]
+  },
+  {
+    "query_id": "F08",
+    "category": "f",
+    "query_text": "Solusi desktop virtual agar karyawan bisa bekerja dari perangkat apa pun dengan data tetap terpusat.",
+    "expected_tbm_tower": [
+      "End User"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-e7b64632e99293038c6f1f2aa3153c10327cf7f82255a227764f4d1d9a5cdd6a",
+      "DOC-PDF-a0df58673c4ee2fccc74cf8e77b99b4a9fd03e8d9a74ee4ba8dae2d7a1bf70d2",
+      "DOC-PDF-afe0b4f7865e39f61f61cf88b9cd52d94c7a1f809b560096f37bdf45c168eefd"
+    ]
+  },
+  {
+    "query_id": "F09",
+    "category": "f",
+    "query_text": "Perangkat KVM over IP atau konsol serial untuk mengakses server di rak dari jarak jauh.",
+    "expected_tbm_tower": [
+      "Delivery"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-a4290596fede1ba26783bc82f5441812f98fc284f62542443bc85daf13fd29e8",
+      "DOC-WEB-c73fdb462667d8fc623442cc25e1dd51624b6259039eaed1c89c7173d2490d5d",
+      "DOC-WEB-4166b7b9a18042dfea87b6cffb366392c64624e24c73c6d64d506ad82f15952c",
+      "DOC-PDF-4c5e19e459f72ebc38c8d49585cfe1723860a503458ad840432474ff17c78782",
+      "DOC-PDF-e0c0df78026e8bc3229bfcabb2a62727d800b972775d60082923e02196ccf84e",
+      "DOC-WEB-148af81cd2ea3d95b3f632b67cc248dc8c46f3f632f414b3276ab04ac126b5d0",
+      "DOC-PDF-e73e0ec0104656b5dfe647bf744761e25ae9a0cd3b4b12f22ec33f1d3f38944a",
+      "DOC-WEB-24fcc491758170262096d011bf073a6d690b003115fa8d834de01db40e0e0223"
+    ]
+  },
+  {
+    "query_id": "F10",
+    "category": "f",
+    "query_text": "Pengelolaan kata sandi perusahaan dengan autentikasi multifaktor dan single sign-on.",
+    "expected_tbm_tower": [
+      "Risk & Compliance"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-706cb70b5c2c3e385dff1dc7ac28ed6b50a4c5792d6a7febcd38e2e6acdde956",
+      "DOC-PDF-848e79276f8ab53939e526dc1ffda1cefb5244d7b0af691ac8fb35e6f09daa82",
+      "DOC-WEB-ac228377611f3243d5584761d549fd6252ab3d279055729d6c317c637f926abe"
+    ]
+  },
+  {
+    "query_id": "F11",
+    "category": "f",
+    "query_text": "Audit perubahan Active Directory dan tata kelola hak akses pengguna untuk kepatuhan.",
+    "expected_tbm_tower": [
+      "Risk & Compliance"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-d77098667190e601dbe9bcd6ce1ed49282fdbf7a603603db5e6578e13723b078",
+      "DOC-PDF-ee42a1c6313b832b4d998a090cfc08f65e63a3ed640e94887199e3e4a55e99a5",
+      "DOC-WEB-10aa0d138edda047586d1e9d16b2c84a00225dc56e4a76b1f04f277af014fdf5"
+    ]
+  },
+  {
+    "query_id": "F12",
+    "category": "f",
+    "query_text": "Switch dengan Power over Ethernet untuk menyalakan kamera dan access point di kantor.",
+    "expected_tbm_tower": [
+      "Network"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-2a9a09961ac73a5789c8e883d5ea1eeed04b8d2c0d14d83b14e276d90e668492",
+      "DOC-PDF-fe84945ba19890c00266a2513e7f756c62958776e5fbb8d91f3e43a34e1ac5e3",
+      "DOC-WEB-1ed68ae57224c8994631bca70932cf719dd742dc78a71f840808a4baaf3ef193"
+    ]
+  },
+  {
+    "query_id": "F13",
+    "category": "f",
+    "query_text": "Pendinginan in-row dan distribusi daya rak untuk ruang server.",
+    "expected_tbm_tower": [
+      "Data Center"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-6440de2999ac7ad0ce820516ba59ee7ee3505c1a119868c53625bc131b27bad6",
+      "DOC-WEB-1953a1b69921fcad614c525eb5bc19d6ba71c54e2a072e23225252ecf464bc6d"
+    ]
+  },
+  {
+    "query_id": "F14",
+    "category": "f",
+    "query_text": "UPS tiga fase modular untuk menjaga daya data center kecil hingga menengah.",
+    "expected_tbm_tower": [
+      "Data Center"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-dc231834c41d9cc6f4f1fc7f894912c091f22a414031e544584a8be05fd9daf1",
+      "DOC-WEB-486e76c010a6fcb7b1ea34898db2d82b94ef71193cd404ba36b0203718624ae6",
+      "DOC-WEB-949cbd9a899b2fea1799716170a801b874e04eb5df28d3faf7df9a38e263f707",
+      "DOC-WEB-baf33897caa44889406f40528469e2db7b233458363e95ff12e9bd7106f3928f"
+    ]
+  },
+  {
+    "query_id": "F15",
+    "category": "f",
+    "query_text": "Platform orkestrasi kontainer Kubernetes untuk aplikasi cloud-native di on-premise.",
+    "expected_tbm_tower": [
+      "Application"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-7bda14e1e4efe7caf494ce5c8bfa2ce5de06ac7afc9271834507f4a3491dc616"
+    ]
+  },
+  {
+    "query_id": "F16",
+    "category": "f",
+    "query_text": "Server dengan banyak akselerator GPU untuk pelatihan model AI.",
+    "expected_tbm_tower": [
+      "Compute"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-5daabb870c8f5acc0f4537d28b57152537346e2f36b64d0ac57b190ae3080ccd",
+      "DOC-PDF-9dca5f4621f332c9c695b679fe43e128ca11580aed0cbe1e2db6a2d9349fd254",
+      "DOC-PDF-2cc2d23cfbc8d8592cf9beb045ae17c2768291f15d0bb92821b1bf06679083db"
+    ]
+  },
+  {
+    "query_id": "F17",
+    "category": "f",
+    "query_text": "Penyimpanan all-flash berlatensi rendah untuk database mission-critical.",
+    "expected_tbm_tower": [
+      "Storage"
+    ],
+    "relevant_product_ids": [
+      "DOC-PDF-447c90affc079221f5185b28086b6c2601964194ef701c36f6a7ff800c7c58d7",
+      "DOC-PDF-9dd3f8c81bef095f9fb6fb47c5955cec1eea7a7faebc011140423e4fb6f88f33",
+      "DOC-PDF-bf2906bf1161be2b4b02390e23e913ba51abaf8f6535a1731cd7cd16c7e160d0",
+      "DOC-WEB-8e931de6ebaa9695bb6c442dcbd434dbb1d1bbb6a9d3824a6632520cdc003b70"
+    ]
+  },
+  {
+    "query_id": "F18",
+    "category": "f",
+    "query_text": "Platform service desk untuk mengelola tiket insiden dan permintaan layanan TI.",
+    "expected_tbm_tower": [
+      "Delivery"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-c6686c486c10ffa322d337d6ddc4d3383c541db1abdd3bf87b15e8abcbff59a2",
+      "DOC-WEB-e950a4b43a24ec0e57f9c49e9add174bb6182a9bbda5a26c1f43aaebc6d66d40"
+    ]
+  },
+  {
+    "query_id": "F19",
+    "category": "f",
+    "query_text": "SIEM untuk pusat operasi keamanan yang mendeteksi ancaman dari log.",
+    "expected_tbm_tower": [
+      "Delivery",
+      "Security"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-93c9df2fbe60a4f235f5a4263a9df5b492219f81dc9203c912627c7d632eec95",
+      "DOC-PDF-d1296f9876ec5950103b692a3e7230132750e4927263d33c5bf96b4a0db43107"
+    ]
+  },
+  {
+    "query_id": "F20",
+    "category": "f",
+    "query_text": "Memprioritaskan kerentanan yang paling mungkin dieksploitasi lalu mempercepat patching.",
+    "expected_tbm_tower": [
+      "Security",
+      "Delivery"
+    ],
+    "relevant_product_ids": [
+      "DOC-WEB-32a4f887afa57fcaef962aa6f0c3baa6a045e122408f283dd701462048679d95",
+      "DOC-PDF-22ac6b3e5d3a3ba7d7986691b331d121332d52a0176745fc140f9199f3e34ba1",
+      "DOC-WEB-fb867f624f99e1603456dee747951e3a38ea51b8dee74603bdce783a78bd0ce6"
+    ]
+  }
+]
