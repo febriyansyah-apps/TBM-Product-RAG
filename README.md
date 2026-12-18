@@ -10,6 +10,7 @@
 ![BM25](https://img.shields.io/badge/BM25-Lexical-6e7781)
 ![Taxonomy](https://img.shields.io/badge/TBM%20Taxonomy-v5.0.1-2da44e)
 ![Status](https://img.shields.io/badge/Status-Research%20Prototype-orange)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
 [Ringkasan](#-ringkasan) · [Arsitektur](#-arsitektur) · [Data](#-data) · [Hasil](#-hasil-eksperimen) · [Menjalankan](#-menjalankan) · [Reproduksi](#-reproduksi-eksperimen) · [Keterbatasan](#-keterbatasan)
 
@@ -78,7 +79,7 @@ LLM via Groq (model dari `GROQ_MODEL`; evaluasi memakai `qwen/qwen3.8-27b`) atau
 | `data/index/` | Indeks FAISS, BM25, dan metadata yang sudah dibangun |
 | `eval/benchmark.json` | **60 kueri** berlabel |
 
-Dataset hanya memuat dokumen produk publik, tanpa data internal atau distributor.
+Dataset hanya memuat dokumen produk publik, tanpa data internal atau distributor. Hak cipta dokumen sumber tetap milik masing-masing vendor; setiap chunk menyertakan `source_url` asal dokumennya, dan korpus disertakan semata-mata untuk keperluan riset dan reproduksi.
 
 <details>
 <summary><b>📋 Kategori benchmark</b></summary>
@@ -187,6 +188,10 @@ TBM-Product-RAG/
 - n = 60 kueri (F = 20) sehingga daya statistik terbatas; tidak ada klaim superioritas yang signifikan.
 - Korpus memuat noise hasil *scraping* (nama produk generik, dokumen hampir duplikat, beberapa dokumen non-TI); lihat [`data_audit.md`](eval/results/data_audit.md).
 - Evaluasi generasi memakai satu model LLM; disarankan pemeriksaan manual atas sampel jawaban.
+
+## 📄 Lisensi
+
+Kode sumber dirilis di bawah [Lisensi MIT](LICENSE). Lisensi ini **tidak mencakup** dokumen produk vendor yang menjadi sumber korpus (`data/`); dokumen tersebut tetap tunduk pada hak cipta dan ketentuan pemiliknya masing-masing.
 
 ## 📚 Sitasi
 
