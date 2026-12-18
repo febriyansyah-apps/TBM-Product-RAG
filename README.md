@@ -11,6 +11,7 @@
 ![Taxonomy](https://img.shields.io/badge/TBM%20Taxonomy-v5.0.1-2da44e)
 ![Status](https://img.shields.io/badge/Status-Research%20Prototype-orange)
 ![License](https://img.shields.io/badge/License-MIT-blue)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-tbmrag.streamlit.app-FF4B4B?logo=streamlit&logoColor=white)](https://tbmrag.streamlit.app/)
 
 [Ringkasan](#-ringkasan) · [Arsitektur](#-arsitektur) · [Data](#-data) · [Hasil](#-hasil-eksperimen) · [Menjalankan](#-menjalankan) · [Reproduksi](#-reproduksi-eksperimen) · [Keterbatasan](#-keterbatasan)
 
@@ -136,6 +137,8 @@ Rincian lengkap: [`summary.csv`](eval/results/summary.csv), [`per_category.csv`]
 
 </details>
 
+> 🔗 **Demo langsung:** https://tbmrag.streamlit.app/
+
 ## 🚀 Menjalankan
 
 ```powershell
@@ -155,6 +158,8 @@ Buka `http://localhost:8501`. Tanpa API key, aplikasi tetap berjalan dengan *ext
 | 📊 Benchmark & Evaluasi Riset | Hasil retrieval, per kategori, uji signifikansi, generasi, dan audit data |
 
 ### Deploy ke Streamlit Community Cloud
+
+Versi publik berjalan di **https://tbmrag.streamlit.app/**. Untuk men-deploy ulang sendiri:
 
 1. Buka [share.streamlit.io](https://share.streamlit.io), pilih repositori ini dan entrypoint `app.py`.
 2. (Opsional) Tambahkan `GROQ_API_KEY` atau `GEMINI_API_KEY` di **App Settings → Secrets**.
