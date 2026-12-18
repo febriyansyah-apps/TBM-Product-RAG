@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any
 
 from src.config import GEMINI_API_KEY, GEMINI_MODEL, GROQ_API_KEY, GROQ_BASE_URL, GROQ_MODEL
@@ -17,6 +17,7 @@ class GenerationResult:
     cited_chunk_ids: list[str]
     provider: str
     latency_ms: float
+    errors: list[str] = field(default_factory=list)
 
 
 _SYSTEM_PROMPT = (
@@ -25,6 +26,17 @@ _SYSTEM_PROMPT = (
     "Sebutkan chunk_id sumber dalam format [chunk_id] untuk setiap klaim fakta. "
     "Jika konteks tidak cukup untuk menjawab, nyatakan dengan jujur bahwa dokumen tidak mendukung jawaban tersebut."
 )
+
+
+def _describe_error(name: str, exc: Exception, secrets: list[str]) -> str:
+    """Short, key-free description of a provider failure for display in the UI."""
+    msg = f"{type(exc).__name__}: {exc}".replace(chr(10), " ")
+    for secret in secrets:
+        if secret:
+            msg = msg.replace(secret, "***")
+    status = getattr(exc, "status_code", None)
+    prefix = f"{name} (HTTP {status})" if status else name
+    return f"{prefix}: {msg[:220]}"
 
 
 def _format_context(chunks: list[dict[str, Any]]) -> str:
@@ -69,6 +81,10 @@ def generate_answer(query: str, chunks: list[dict[str, Any]]) -> GenerationResul
     context = _format_context(chunks)
     user_prompt = f"Pertanyaan:\n{query}\n\nKonteks Dokumen:\n{context}"
     valid_ids = {c["chunk_id"] for c in chunks}
+    errors: list[str] = []
+    secrets = [GROQ_API_KEY, GEMINI_API_KEY]
+    if not GROQ_API_KEY and not GEMINI_API_KEY:
+        errors.append("Tidak ada GROQ_API_KEY / GEMINI_API_KEY yang terbaca (cek Secrets atau .env).")
 
     # 1. Try Groq
     if GROQ_API_KEY:
@@ -87,9 +103,11 @@ def generate_answer(query: str, chunks: list[dict[str, Any]]) -> GenerationResul
             )
             text = (resp.choices[0].message.content or "").strip()
             cited = [cid for cid in valid_ids if cid in text]
+            if not text:
+                raise ValueError("respons kosong dari model")
             return GenerationResult(text, cited, f"groq:{GROQ_MODEL}", round((time.perf_counter() - t0) * 1000, 2))
-        except Exception:
-            pass
+        except Exception as exc:
+            errors.append(_describe_error(f"Groq [{GROQ_MODEL}]", exc, secrets))
 
     # 2. Try Gemini
     if GEMINI_API_KEY:
@@ -103,10 +121,14 @@ def generate_answer(query: str, chunks: list[dict[str, Any]]) -> GenerationResul
             )
             text = (resp.text or "").strip()
             cited = [cid for cid in valid_ids if cid in text]
+            if not text:
+                raise ValueError("respons kosong dari model")
             return GenerationResult(text, cited, f"gemini:{GEMINI_MODEL}", round((time.perf_counter() - t0) * 1000, 2))
-        except Exception:
-            pass
+        except Exception as exc:
+            errors.append(_describe_error(f"Gemini [{GEMINI_MODEL}]", exc, secrets))
 
     # 3. Extractive fallback (no API key or quota exhausted)
     ans, cited = _extractive_fallback(query, chunks, "API key tidak tersedia / kuota habis")
-    return GenerationResult(ans, cited, "extractive_fallback", round((time.perf_counter() - t0) * 1000, 2))
+    return GenerationResult(
+        ans, cited, "extractive_fallback", round((time.perf_counter() - t0) * 1000, 2), errors
+    )

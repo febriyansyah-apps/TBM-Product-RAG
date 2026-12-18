@@ -7,7 +7,7 @@ import json
 import pandas as pd
 import streamlit as st
 
-from src.config import BENCHMARK_PATH, RESULTS_DIR, TAXONOMY_PATH
+from src.config import BENCHMARK_PATH, GEMINI_API_KEY, GROQ_API_KEY, GROQ_MODEL, RESULTS_DIR, TAXONOMY_PATH
 from src.generator import generate_answer
 from src.retriever import ProductRetriever, RetrievalMode
 from src.taxonomy import get_tower_names, load_taxonomy
@@ -150,7 +150,11 @@ def render_result(result: dict) -> None:
     if is_abstain(gen.answer, gen.provider):
         st.warning("Sistem menilai bukti di korpus tidak cukup untuk menjawab pertanyaan ini.")
     if gen.provider == "extractive_fallback":
-        st.info("Mode ekstraktif: tidak ada API key/kuota LLM, jawaban berupa ringkasan potongan dokumen.")
+        st.info("Mode ekstraktif: LLM tidak dapat dipakai, jawaban berupa ringkasan potongan dokumen.")
+        if gen.errors:
+            with st.expander("Penyebab fallback (diagnosis)"):
+                for err in gen.errors:
+                    st.code(err, language=None)
     st.markdown(gen.answer)
     with st.expander("Salin jawaban (teks mentah)"):
         st.code(gen.answer, language=None)
@@ -359,6 +363,11 @@ def main() -> None:
         if tower_filter != "All":
             st.info(f"Filter aktif: hanya tower **{tower_filter}**.")
         top_k = st.slider("Top-K Dokumen", min_value=1, max_value=10, value=5)
+
+        st.caption(
+            f"LLM: Groq {'✅ key terdeteksi · ' + GROQ_MODEL if GROQ_API_KEY else '⚪ key kosong'} · "
+            f"Gemini {'✅' if GEMINI_API_KEY else '⚪ key kosong'}"
+        )
 
         st.divider()
         st.metric("Total Produk Unik", len(products_df))
